@@ -1,0 +1,13 @@
+class,unique_flows,percent
+Thing_Speak,7597,31.89
+ARP_poisioning,5294,22.22
+MQTT_Publish,4141,17.38
+NMAP_OS_DETECTION,1899,7.97
+NMAP_XMAS_TREE_SCAN,1894,7.95
+NMAP_UDP_SCAN,1147,4.81
+NMAP_TCP_scan,1002,4.21
+DDOS_Slowloris,532,2.23
+Wipro_bulb,219,0.92
+DOS_SYN_Hping,57,0.24
+Metasploit_Brute_Force_SSH,35,0.15
+NMAP_FIN_SCAN,5,0.02

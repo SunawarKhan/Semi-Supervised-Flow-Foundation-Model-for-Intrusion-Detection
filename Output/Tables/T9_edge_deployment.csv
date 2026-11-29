@@ -1,0 +1,3 @@
+model,features,MacroF1,size_KB,throughput_us_per_flow,single_flow_latency_us
+SSFM-IDS full ensemble,81,0.878,3831.521,101.531,
+"SSFM-Edge (distilled, top-20 SHAP)",20,0.865,587.356,12.419,107.967

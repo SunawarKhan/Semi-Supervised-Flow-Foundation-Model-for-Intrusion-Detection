@@ -1,0 +1,5 @@
+comparison,proposed_MacroF1_95CI,baseline_MacroF1_95CI,McNemar_p,only_proposed_correct,only_baseline_correct
+SSFM-IDS vs Two-pass RF (prior),"[0.8566, 0.8924]","[0.8405, 0.8850]",0.211522,25,16
+SSFM-IDS vs LightGBM (sup.),"[0.8566, 0.8924]","[0.8030, 0.8789]",0.00729,32,13
+SSFM-IDS vs Teacher ensemble,"[0.8566, 0.8924]","[0.8188, 0.8733]",0.135593,15,7
+SSFM-IDS vs FlowFM-CFM student,"[0.8566, 0.8924]","[0.8477, 0.8843]",0.002389,57,28

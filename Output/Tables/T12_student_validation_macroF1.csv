@@ -1,0 +1,34 @@
+seed,budget,student_variant,best_val_macroF1
+42,0.01,FTT-sup,0.8002
+42,0.01,FlowFM-CFM,0.813
+42,0.01,w/o FlowFM pre-training,0.8208
+42,0.01,w/o semi-supervision (pre-train + FT only),0.7893
+42,0.01,w/o consensus gate,0.7984
+42,0.01,w/o logit adjustment,0.8186
+42,0.01,w/o teacher fusion,0.7698
+42,0.05,FTT-sup,0.825
+42,0.05,FlowFM-CFM,0.8349
+42,0.1,FTT-sup,0.8316
+42,0.1,FlowFM-CFM,0.8392
+7,0.01,FTT-sup,0.7967
+7,0.01,FlowFM-CFM,0.8055
+7,0.01,w/o FlowFM pre-training,0.8124
+7,0.01,w/o semi-supervision (pre-train + FT only),0.7905
+7,0.01,w/o consensus gate,0.7908
+7,0.01,w/o logit adjustment,0.8164
+7,0.01,w/o teacher fusion,0.7912
+7,0.05,FTT-sup,0.8236
+7,0.05,FlowFM-CFM,0.8359
+7,0.1,FTT-sup,0.8308
+7,0.1,FlowFM-CFM,0.8508
+2024,0.01,FTT-sup,0.8347
+2024,0.01,FlowFM-CFM,0.8417
+2024,0.01,w/o FlowFM pre-training,0.8404
+2024,0.01,w/o semi-supervision (pre-train + FT only),0.8185
+2024,0.01,w/o consensus gate,0.8278
+2024,0.01,w/o logit adjustment,0.8508
+2024,0.01,w/o teacher fusion,0.8174
+2024,0.05,FTT-sup,0.8524
+2024,0.05,FlowFM-CFM,0.8451
+2024,0.1,FTT-sup,0.85
+2024,0.1,FlowFM-CFM,0.8494

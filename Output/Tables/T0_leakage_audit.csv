@@ -1,0 +1,5 @@
+check,accuracy,macro_F1,count
+Row-index column 'Unnamed: 0' ONLY (5-fold CV),0.744219,0.132469,
+Exact duplicate flows removed,,,99278.0
+Label-conflicting duplicates removed,,,17.0
+Constant columns removed,,,1.0

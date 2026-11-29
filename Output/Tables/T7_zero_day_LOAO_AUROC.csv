@@ -1,0 +1,12 @@
+held_out_attack,FlowFM embedding,Raw features
+ARP_poisioning,0.9787,0.9418
+DDOS_Slowloris,0.9693,0.9759
+DOS_SYN_Hping,0.9329,0.9935
+MQTT_Publish,0.9987,0.9713
+Metasploit_Brute_Force_SSH,0.8770,0.9431
+NMAP_OS_DETECTION,0.9917,0.9422
+NMAP_TCP_scan,0.9996,0.9451
+NMAP_UDP_SCAN,0.9869,0.9932
+NMAP_XMAS_TREE_SCAN,0.9956,0.9721
+Thing_Speak,0.9865,0.8531
+Wipro_bulb,0.9052,0.9364
